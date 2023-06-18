@@ -3,4 +3,5 @@
 
 ### Key notes
 * use WSL (Windows Subsystem for Linux) any docker commands its recommended to run here
-* use lower or stable version mariadb e.g MARIADB_VERSION=10.9.6 to avoid mariadb status exited 
+* use lower or stable version mariadb e.g MARIADB_VERSION=10.9.6 to avoid mariadb status exited
+* window start icon search for ' turn windows features on and off ' enable ' hyper-v , virtual machin platform , windows subsystem for linux enable ' them if no hyper-v on the list and  virtual machin platform is enable then hyper-v is already enable
