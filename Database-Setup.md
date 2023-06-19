@@ -20,3 +20,10 @@ Windows 11 user
 2.  SHOW GRANTS FOR 'default'@'%';
 ## Result should be this
 <img width="633" alt="mariadbGrants" src="https://github.com/dionmar-lariosa/laravel-todo-api/assets/121754431/2621d3a0-a966-4547-ad19-77400f65ad07">
+
+
+***
+## MariaDB docs
+## [reference on grants](https://mariadb.com/kb/en/grant/)
+## [reference on revoke](https://mariadb.com/kb/en/revoke/)
+## [chat gpt convo source](https://chat.openai.com/share/e42fcf45-5d34-4eae-9a4d-3d05a86dd44b)
