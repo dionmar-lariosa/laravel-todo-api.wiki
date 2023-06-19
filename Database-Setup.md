@@ -26,4 +26,3 @@ Windows 11 user
 ## MariaDB [docs](https://mariadb.com/kb/en/documentation/)
 ## [reference on grants](https://mariadb.com/kb/en/grant/)
 ## [reference on revoke](https://mariadb.com/kb/en/revoke/)
-## [chat gpt convo source](https://chat.openai.com/share/e42fcf45-5d34-4eae-9a4d-3d05a86dd44b)
